@@ -1,0 +1,9 @@
+BONUS: KANTOR 3D KARYAWAN AI
+
+Isi folder:
+- kantor-3d.html      -> dobel-klik untuk membuka kantor 3D di browser (Chrome disarankan).
+- skill-kantor-3d/    -> skill untuk Claude atau Antigravity, supaya AI bisa mengubah kantor 3D-mu.
+- LISENSI-PIHAK-KETIGA.txt -> lisensi Three.js (library 3D yang dipakai).
+
+Cara pakai lengkap ada di panduan, bagian "Bonus: Kantor 3D".
+Mengubah nama, lantai, dan karyawan: buka kantor-3d.html dengan Notepad, ubah bagian PENGATURAN di paling atas, simpan, lalu buka lagi di browser.
