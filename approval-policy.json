@@ -1,0 +1,21 @@
+{
+  "mode": "semi-autonomous",
+  "auto_allowed": [
+    "topic_research_draft",
+    "script_draft",
+    "seo_draft",
+    "quality_checks",
+    "internal_report"
+  ],
+  "approval_required": [
+    "publish",
+    "schedule_publish",
+    "send_external_message",
+    "spend_money",
+    "delete_data",
+    "change_credentials",
+    "deploy"
+  ],
+  "default_job_status": "awaiting_approval",
+  "emergency_stop": "Set AGENT_PAUSED=true in runtime environment and disable n8n workflow."
+}

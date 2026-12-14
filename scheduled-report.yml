@@ -1,0 +1,16 @@
+name: Scheduled Status Report
+on:
+  schedule:
+    - cron: '0 1 * * *'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  report:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Report current repository status
+        run: |
+          echo "Pak Tani Digital Agent repository check"
+          echo "This workflow does not publish or modify content."
